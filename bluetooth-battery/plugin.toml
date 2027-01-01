@@ -1,0 +1,20 @@
+id = "eart123/bluetooth-battery"
+name = "Bluetooth Battery"
+version = "1.1.1"
+plugin_api = 51
+author = "Eart123"
+license = "MIT"
+icon = "bluetooth"
+description = "Show connected Bluetooth device batteries as filled, device-specific icons in the bar."
+tags = ["bar", "panel", "hardware", "indicator", "utility"]
+dependencies = ["python3", "bluetoothctl"]
+
+[[widget]]
+id = "battery"
+entry = "widget.luau"
+
+[[panel]]
+id = "details"
+entry = "panel.luau"
+width = 340
+height = 240
